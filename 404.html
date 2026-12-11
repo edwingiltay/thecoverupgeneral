@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Pagina niet gevonden &ndash; De doofpotgeneraal</title>
+<link rel="icon" type="image/svg+xml" href="https://www.dedoofpotgeneraal.nl/favicon.svg">
+<link rel="icon" type="image/png" href="https://www.dedoofpotgeneraal.nl/favicon-96x96.png" sizes="96x96">
+<!-- Foutpagina (29 nov 2026, na de technische controle). De server toont haar bij elk adres dat niet
+     bestaat (ErrorDocument 404 in htaccess); GitHub Pages gebruikt een bestand met deze naam vanzelf
+     voor de mirror. Alle links zijn volledige adressen, omdat de pagina op elke diepte kan verschijnen
+     (/doc/x, /card/en/x) en ook op de mirror. Geen gedeelde css of js: zo hoeft er bij een versiebump
+     niets mee. -->
+<style>
+html{background:#FAFAFA;}
+body{margin:0;font-family:"Helvetica","Arial",sans-serif;color:#202020;line-height:1.45;}
+.kop{background:#505969;color:#FFFFFF;padding:22px 20px 18px;text-align:center;}
+.kop a{color:#FFFFFF;text-decoration:none;font-size:26px;letter-spacing:1px;text-transform:uppercase;}
+.kop p{margin:4px 0 0;font-size:15px;color:#E4E6EA;}
+main{max-width:560px;margin:0 auto;padding:26px 20px 40px;}
+h1{font-size:21px;font-weight:normal;margin:0 0 6px;}
+.code{color:#800000;font-weight:bold;}
+ul{list-style:none;margin:22px 0 0;padding:0;border-top:1px solid #D8D8D8;}
+li{border-bottom:1px solid #D8D8D8;padding:11px 2px;display:flex;flex-wrap:wrap;gap:2px 12px;align-items:baseline;}
+li .tekst{flex:1 1 260px;font-size:15px;}
+li a{color:#800000;font-size:15px;white-space:nowrap;}
+li a:hover,li a:focus-visible{color:#F00000;}
+@media (max-width:480px){.kop a{font-size:22px;} li{display:block;} li a{display:inline-block;margin-top:2px;}}
+</style>
+</head>
+<body>
+<div class="kop" id="kop"><a href="https://www.dedoofpotgeneraal.nl/">De doofpotgeneraal</a>
+<p>Een &bdquo;verboden&ldquo; boek van Edwin Giltay</p></div>
+<main id="inhoud">
+<h1><span class="code">404</span> &middot; Pagina niet gevonden</h1>
+<p>Dit adres bestaat niet (meer). Mogelijk is het document verplaatst of hernoemd. Alle stukken staan op de voorpagina en zijn ook met de zoekfunctie te vinden.</p>
+<ul>
+<li lang="nl"><span class="tekst">Deze pagina bestaat niet (meer).</span><a href="https://www.dedoofpotgeneraal.nl/">De doofpotgeneraal &rsaquo;</a></li>
+<li lang="en"><span class="tekst">This page does not exist (any more).</span><a href="https://www.dedoofpotgeneraal.nl/english.htm">The Cover-up General &rsaquo;</a></li>
+<li lang="de"><span class="tekst">Diese Seite gibt es nicht (mehr).</span><a href="https://www.dedoofpotgeneraal.nl/deutsch.htm">Der Cover-up-General &rsaquo;</a></li>
+<li lang="fr"><span class="tekst">Cette page n&rsquo;existe pas ou plus.</span><a href="https://www.dedoofpotgeneraal.nl/francais.htm">Le Général de dissimulation &rsaquo;</a></li>
+<li lang="hr"><span class="tekst">Ova stranica ne postoji ili više ne postoji.</span><a href="https://www.dedoofpotgeneraal.nl/bosanski.htm">General zataškavanja &rsaquo;</a></li>
+<li lang="es"><span class="tekst">Esta página no existe o ya no existe.</span><a href="https://www.dedoofpotgeneraal.nl/espanol.htm">El general del encubrimiento &rsaquo;</a></li>
+</ul>
+</main>
+<script>
+/* franserkelens.com deelt de map en de htaccess van deze site, en dus ook deze foutpagina. Daar
+   hoort geen verwijzing naar het boek: kop en tekst worden dan die van de schilderijensite. */
+(function(){
+  if(!/franserkelens\.com$/i.test(location.hostname)) return;
+  document.title = 'Pagina niet gevonden – Frans Erkelens';
+  document.getElementById('kop').innerHTML = '<a href="https://www.franserkelens.com/">Frans Erkelens</a>';
+  document.getElementById('inhoud').innerHTML = '<h1><span class="code">404</span> &middot; Pagina niet gevonden</h1>' +
+    '<p>Dit adres bestaat niet (meer).</p><p><a href="https://www.franserkelens.com/" style="color:#800000">Naar de voorpagina &rsaquo;</a></p>';
+})();
+</script>
+</body>
+</html>
